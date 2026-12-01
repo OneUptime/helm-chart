@@ -13,6 +13,46 @@ entries:
           url: https://github.com/OneUptime/oneuptime/issues
       artifacthub.io/prerelease: "false"
     apiVersion: v2
+    appVersion: 18.1.0
+    created: "2026-12-01T19:30:16.772023054Z"
+    description: OneUptime Kubernetes Monitoring Agent — collects cluster metrics,
+      events, and logs via OpenTelemetry and sends them to your OneUptime instance.
+    digest: a03c3508d59666ba751640da1f5b79b2a8dcf0f2e55b5875067523686b692c2a
+    home: https://oneuptime.com
+    icon: https://oneuptime.com/img/OneUptimePNG/1.png
+    keywords:
+    - monitoring
+    - observability
+    - kubernetes
+    - opentelemetry
+    - metrics
+    - logs
+    - events
+    - apm
+    maintainers:
+    - email: hello@oneuptime.com
+      name: OneUptime
+      url: https://oneuptime.com
+    name: kubernetes-agent
+    sources:
+    - https://github.com/OneUptime/oneuptime
+    - https://github.com/OneUptime/helm-chart
+    type: application
+    urls:
+    - kubernetes-agent-18.1.0.tgz
+    version: 18.1.0
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: documentation
+          url: https://oneuptime.com/docs
+        - name: source
+          url: https://github.com/OneUptime/oneuptime
+        - name: support
+          url: https://github.com/OneUptime/oneuptime/issues
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
     appVersion: 18.0.0
     created: "2026-11-29T06:42:47.711069901Z"
     description: OneUptime Kubernetes Monitoring Agent — collects cluster metrics,
@@ -10338,6 +10378,65 @@ entries:
     - kubernetes-agent-10.0.35.tgz
     version: 10.0.35
   oneuptime:
+  - annotations:
+      artifacthub.io/category: monitoring-logging
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: documentation
+          url: https://oneuptime.com/docs
+        - name: source
+          url: https://github.com/OneUptime/oneuptime
+        - name: support
+          url: https://github.com/OneUptime/oneuptime/issues
+      artifacthub.io/prerelease: "false"
+      artifacthub.io/signKey: |
+        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
+        url: https://keybase.io/oneuptime/pgp_keys.asc
+    apiVersion: v2
+    appVersion: 18.1.0
+    created: "2026-12-01T19:30:16.792977307Z"
+    dependencies:
+    - condition: keda.install,keda.enabled
+      name: keda
+      repository: https://kedacore.github.io/charts
+      version: 2.20.1
+    - condition: postgresOperator.cnpg.enabled
+      name: cloudnative-pg
+      repository: https://cloudnative-pg.github.io/charts
+      version: 0.28.2
+    - condition: clickhouseOperator.altinity.enabled
+      name: altinity-clickhouse-operator
+      repository: https://helm.altinity.com/
+      version: 0.27.1
+    description: The Complete Open-Source Observability Platform
+    digest: 7c717b188c1e14cb5f2ca7cc215c2de3c770bf180f0558afaffe1bf62f11f36a
+    home: https://oneuptime.com
+    icon: https://oneuptime.com/img/OneUptimePNG/1.png
+    keywords:
+    - monitoring
+    - observability
+    - uptime
+    - status-page
+    - incident-management
+    - on-call
+    - apm
+    - log-management
+    - error-tracking
+    - alerting
+    - sre
+    - opentelemetry
+    maintainers:
+    - email: hello@oneuptime.com
+      name: OneUptime
+      url: https://oneuptime.com
+    name: oneuptime
+    sources:
+    - https://github.com/OneUptime/oneuptime
+    - https://github.com/OneUptime/helm-chart
+    type: application
+    urls:
+    - oneuptime-18.1.0.tgz
+    version: 18.1.0
   - annotations:
       artifacthub.io/category: monitoring-logging
       artifacthub.io/license: Apache-2.0
@@ -28447,144 +28546,6 @@ entries:
     urls:
     - oneuptime-9.1.0.tgz
     version: 9.1.0
-  - annotations:
-      artifacthub.io/category: monitoring-logging
-      artifacthub.io/license: MIT
-      artifacthub.io/prerelease: "false"
-      artifacthub.io/signKey: |
-        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
-        url: https://keybase.io/oneuptime/pgp_keys.asc
-    apiVersion: v2
-    appVersion: 9.1.0+build.5617
-    created: "2026-11-29T06:43:03.464815988Z"
-    dependencies:
-    - condition: keda.enabled
-      name: keda
-      repository: https://kedacore.github.io/charts
-      version: 2.17.2
-    description: The Complete Open-Source Observability Platform
-    digest: 4ffefa4b21863c662723664254d936f556dbf34e3f96db39da22ac31b290b7a3
-    icon: https://raw.githubusercontent.com/OneUptime/oneuptime/master/Home/Static/img/OneUptimePNG/1.png
-    name: oneuptime
-    type: application
-    urls:
-    - oneuptime-9.1.0+build.5617.tgz
-    version: 9.1.0+build.5617
-  - annotations:
-      artifacthub.io/category: monitoring-logging
-      artifacthub.io/license: MIT
-      artifacthub.io/prerelease: "false"
-      artifacthub.io/signKey: |
-        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
-        url: https://keybase.io/oneuptime/pgp_keys.asc
-    apiVersion: v2
-    appVersion: 9.1.0+build.5614
-    created: "2026-11-29T06:43:03.460081619Z"
-    dependencies:
-    - condition: keda.enabled
-      name: keda
-      repository: https://kedacore.github.io/charts
-      version: 2.17.2
-    description: The Complete Open-Source Observability Platform
-    digest: d7e71fce348a0f113ed50778bbfee40bf7004c958a086aba6304f87dcb667740
-    icon: https://raw.githubusercontent.com/OneUptime/oneuptime/master/Home/Static/img/OneUptimePNG/1.png
-    name: oneuptime
-    type: application
-    urls:
-    - oneuptime-9.1.0+build.5614.tgz
-    version: 9.1.0+build.5614
-  - annotations:
-      artifacthub.io/category: monitoring-logging
-      artifacthub.io/license: MIT
-      artifacthub.io/prerelease: "false"
-      artifacthub.io/signKey: |
-        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
-        url: https://keybase.io/oneuptime/pgp_keys.asc
-    apiVersion: v2
-    appVersion: 9.1.0+build.5613
-    created: "2026-11-29T06:43:03.454291818Z"
-    dependencies:
-    - condition: keda.enabled
-      name: keda
-      repository: https://kedacore.github.io/charts
-      version: 2.17.2
-    description: The Complete Open-Source Observability Platform
-    digest: 3cd2977784c04a7548e7a9cfc4508503b31a61fcc9130f0d2e469ba95b857ad6
-    icon: https://raw.githubusercontent.com/OneUptime/oneuptime/master/Home/Static/img/OneUptimePNG/1.png
-    name: oneuptime
-    type: application
-    urls:
-    - oneuptime-9.1.0+build.5613.tgz
-    version: 9.1.0+build.5613
-  - annotations:
-      artifacthub.io/category: monitoring-logging
-      artifacthub.io/license: MIT
-      artifacthub.io/prerelease: "false"
-      artifacthub.io/signKey: |
-        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
-        url: https://keybase.io/oneuptime/pgp_keys.asc
-    apiVersion: v2
-    appVersion: 9.1.0+build.5609
-    created: "2026-11-29T06:43:03.448763873Z"
-    dependencies:
-    - condition: keda.enabled
-      name: keda
-      repository: https://kedacore.github.io/charts
-      version: 2.17.2
-    description: The Complete Open-Source Observability Platform
-    digest: 45714bca183e692fc14ec0f395f5177b9dedcf424462e14955cd504332d5cdc5
-    icon: https://raw.githubusercontent.com/OneUptime/oneuptime/master/Home/Static/img/OneUptimePNG/1.png
-    name: oneuptime
-    type: application
-    urls:
-    - oneuptime-9.1.0+build.5609.tgz
-    version: 9.1.0+build.5609
-  - annotations:
-      artifacthub.io/category: monitoring-logging
-      artifacthub.io/license: MIT
-      artifacthub.io/prerelease: "false"
-      artifacthub.io/signKey: |
-        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
-        url: https://keybase.io/oneuptime/pgp_keys.asc
-    apiVersion: v2
-    appVersion: 9.1.0+build.5606
-    created: "2026-11-29T06:43:03.444130394Z"
-    dependencies:
-    - condition: keda.enabled
-      name: keda
-      repository: https://kedacore.github.io/charts
-      version: 2.17.2
-    description: The Complete Open-Source Observability Platform
-    digest: 3d850d28902dff07b3bc617cc27079ab71708a21034e0e6b15780169c5e6a5c0
-    icon: https://raw.githubusercontent.com/OneUptime/oneuptime/master/Home/Static/img/OneUptimePNG/1.png
-    name: oneuptime
-    type: application
-    urls:
-    - oneuptime-9.1.0+build.5606.tgz
-    version: 9.1.0+build.5606
-  - annotations:
-      artifacthub.io/category: monitoring-logging
-      artifacthub.io/license: MIT
-      artifacthub.io/prerelease: "false"
-      artifacthub.io/signKey: |
-        fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
-        url: https://keybase.io/oneuptime/pgp_keys.asc
-    apiVersion: v2
-    appVersion: 9.1.0+build.5604
-    created: "2026-11-29T06:43:03.438390691Z"
-    dependencies:
-    - condition: keda.enabled
-      name: keda
-      repository: https://kedacore.github.io/charts
-      version: 2.17.2
-    description: The Complete Open-Source Observability Platform
-    digest: c349c5b46a0a62f563f01e83d82ea6626b86a5c1eafff1867693379e842e4f43
-    icon: https://raw.githubusercontent.com/OneUptime/oneuptime/master/Home/Static/img/OneUptimePNG/1.png
-    name: oneuptime
-    type: application
-    urls:
-    - oneuptime-9.1.0+build.5604.tgz
-    version: 9.1.0+build.5604
   - annotations:
       artifacthub.io/category: monitoring-logging
       artifacthub.io/license: MIT
@@ -56382,4 +56343,4 @@ entries:
     urls:
     - oneuptime-7.0.796.tgz
     version: 7.0.796
-generated: "2026-11-29T06:42:46.705403372Z"
+generated: "2026-12-01T19:30:16.763543188Z"
