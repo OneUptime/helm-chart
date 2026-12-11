@@ -1,0 +1,83 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: monitoring-logging
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: documentation
+      url: https://oneuptime.com/docs
+    - name: source
+      url: https://github.com/OneUptime/oneuptime
+    - name: support
+      url: https://github.com/OneUptime/oneuptime/issues
+  artifacthub.io/prerelease: "false"
+  artifacthub.io/signKey: |
+    fingerprint: 83F2C1DDF58A052464C4A1729D87E494AC016697
+    url: https://keybase.io/oneuptime/pgp_keys.asc
+apiVersion: v2
+appVersion: 18.7.0
+dependencies:
+- - condition: keda.install,keda.enabled
+  name: keda
+  repository: https://kedacore.github.io/charts
+  version: 2.20.1
+- - condition: postgresOperator.cnpg.enabled,highAvailability
+  name: cloudnative-pg
+  repository: https://cloudnative-pg.github.io/charts
+  version: 0.28.2
+- - condition: clickhouseOperator.altinity.enabled,highAvailability
+  name: altinity-clickhouse-operator
+  repository: https://helm.altinity.com/
+  version: 0.27.1
+- - name: oneuptime-partials
+  repository: ""
+  version: 0.1.0
+description: The Complete Open-Source Observability Platform
+home: https://oneuptime.com
+icon: https://oneuptime.com/img/OneUptimePNG/1.png
+keywords:
+- - monitoring
+- - observability
+- - uptime
+- - status-page
+- - incident-management
+- - on-call
+- - apm
+- - log-management
+- - error-tracking
+- - alerting
+- - sre
+- - opentelemetry
+maintainers:
+- - email: hello@oneuptime.com
+  name: OneUptime
+  url: https://oneuptime.com
+name: oneuptime
+sources:
+- - https://github.com/OneUptime/oneuptime
+- - https://github.com/OneUptime/helm-chart
+type: application
+version: 18.7.0
+
+...
+files:
+  oneuptime-18.7.0.tgz: sha256:c37a3cffdd76f2ee48ab2d57bb9d251b4069fdfb2078bc801f7a22f380280d25
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrHIaACRCdh+SUrAFml0UUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnQkYZSYVzwG/YtTg/wMM1GZVfTtuDiOLOA4HFf1ERTroW
+IQSD8sHd9YoFJGTEoXKdh+SUrAFmlwAA69oP/1XZaG3OK+qRA9Fwf5sJaZRUvb2j
+bxQCOA0g3ADreh/kaf4hhINFE4LH9Ygj1XXp03mWRjD5+AJkO1dQ1bCwe3+PThNK
+fbgLKDr8/Vh3OEXg0dcMsyYYyx4QDk1fyxYElK1QTAYWBDMG+X124GfRoe1n6Op/
+xmdA/q2/p+mHH4NtVV2bCBF/CutZvCnGWpnWM9jj3pVmmvAqRTCsrz1lXShdM3p8
+ZQrW1IkrzLAcZFanNbyZy/Yv5C66HTTS7R+0kvopLvIDTzyEGLLTEzNNS9YTI5ea
+AIyDBvQSsVe2UweWnCDDxX1HOyB9KgHh9O478DDoQN7lwLhLYfHqydG9mWdZ4EJH
+nYPO/dkbq+o3WBGwLqHvUPX4Dt459+uOpdoWcbz0a1HEP6w1iVfNCWrBtFT6pIB7
+1Trxo/X7JtmomJ4WH/lfQtsz6a9je1lSBvGBmioiqgcuyL3RgUJsEQsGKCc8A7UW
+8QBJALGAkwtKy5cjbOiPzNP02wPaGWS2Xo8Z/ZyPIa29gatoB8wwZbBiuXdAK3j5
+wLXRsF2o2XW5zhdNoeGpRqS/qmywZI80Ulfq4bTJG9hAhqJc+7Fi8bZKRTA2LtWQ
+5PG6A38ERJZSNM7YxqbHfLwHwWjucfgmzfpvnnXh2Dp8UnUGyVBHc6ZT5aKMyqMJ
+ln6f3Pf21S8Ic2I1
+-----END PGP SIGNATURE-----
