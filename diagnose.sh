@@ -108,7 +108,7 @@ set -o pipefail
 # when /install/diagnose serves it and when release.yml publishes it to
 # helm-chart.oneuptime.com. Empty in a copy taken straight from the
 # repository, which reports "unreleased".
-SCRIPT_RELEASE="18.7.0"
+SCRIPT_RELEASE="18.7.1"
 
 NAMESPACE=""
 RELEASE=""
